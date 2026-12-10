@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>財富自我循環實戰專案</title>
+    <title>財富自我循環實戰方案</title>
     <!-- 引入 Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- 引入 FontAwesome 圖示 -->
@@ -40,7 +40,7 @@
 <body class="bg-gray-100 pb-24">
     <header class="hero-bg text-white text-center py-12 px-4 shadow-lg rounded-b-3xl">
         <div class="text-brand-gold font-bold tracking-widest text-sm mb-2">不只是賣保單，而是建立長期信任</div>
-        <h1 class="text-3xl font-extrabold leading-tight mb-4">財富自我循環<br><span class="text-4xl text-brand-gold">實戰專案</span></h1>
+        <h1 class="text-3xl font-extrabold leading-tight mb-4">財富自我循環<br><span class="text-4xl text-brand-gold">實戰方案</span></h1>
         <p class="text-lg opacity-90 mb-6">學會<strong class="text-yellow-300">成交</strong>的方法，培養<strong class="text-yellow-300">服務</strong>的底氣</p>
         <div class="inline-block bg-white text-brand-blue font-bold py-2 px-6 rounded-full shadow-md">一套方法 ＋ 一個系統 ＝ 持續成交</div>
     </header>
@@ -139,11 +139,11 @@
             </div>
         </section>
 
-        <!-- 🌟 6 張課程說明圖片：自適應滿版橫向輪播 🌟 -->
+        <!-- 🌟 8 張課程說明圖片：自適應滿版橫向輪播 🌟 -->
         <section class="relative max-w-full">
             <div class="flex items-center justify-between text-xs text-gray-500 font-bold mb-2 px-1">
                 <span><i class="fas fa-images mr-1 text-brand-gold"></i> 專案介紹</span>
-                <span class="text-brand-blue font-bold" id="pageIndicatorText">1 / 6 頁</span>
+                <span class="text-brand-blue font-bold" id="pageIndicatorText">1 / 8 頁</span>
             </div>
             
             <!-- 輪播主體與左右箭頭的相對定位容器 -->
@@ -179,6 +179,14 @@
                     <div class="w-full flex-shrink-0 snap-center rounded-2xl shadow-md overflow-hidden bg-white border border-gray-100">
                         <img src="包班報名表_財富自我循環專案_06.jpg" alt="包班報名表 財富自我循環專案 06" class="w-full h-auto block" loading="lazy">
                     </div>
+                    <!-- 專案介紹 7 -->
+                    <div class="w-full flex-shrink-0 snap-center rounded-2xl shadow-md overflow-hidden bg-white border border-gray-100">
+                        <img src="包班報名表_財富自我循環專案_07.jpg" alt="包班報名表 財富自我循環專案 07" class="w-full h-auto block" loading="lazy">
+                    </div>
+                    <!-- 專案介紹 8 -->
+                    <div class="w-full flex-shrink-0 snap-center rounded-2xl shadow-md overflow-hidden bg-white border border-gray-100">
+                        <img src="包班報名表_財富自我循環專案_08.jpg" alt="包班報名表 財富自我循環專案 08" class="w-full h-auto block" loading="lazy">
+                    </div>
                 </div>
 
                 <!-- 右箭頭 -->
@@ -195,6 +203,8 @@
                 <button type="button" class="dot w-2 h-2 rounded-full bg-gray-300 transition-all duration-300" data-index="3"></button>
                 <button type="button" class="dot w-2 h-2 rounded-full bg-gray-300 transition-all duration-300" data-index="4"></button>
                 <button type="button" class="dot w-2 h-2 rounded-full bg-gray-300 transition-all duration-300" data-index="5"></button>
+                <button type="button" class="dot w-2 h-2 rounded-full bg-gray-300 transition-all duration-300" data-index="6"></button>
+                <button type="button" class="dot w-2 h-2 rounded-full bg-gray-300 transition-all duration-300" data-index="7"></button>
             </div>
         </section>
             
@@ -351,7 +361,7 @@
             const nextBtn = document.getElementById('nextBtn');
             const dots = document.querySelectorAll('.dot');
             const pageIndicatorText = document.getElementById('pageIndicatorText');
-            const totalImages = 6;
+            const totalImages = 8;
 
             // 更新指示點與文字狀態
             const updateDots = (index) => {
